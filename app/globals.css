@@ -1,0 +1,20 @@
+:root {
+  --bg: #F2F2F7;
+  --white: #FFFFFF;
+  --brd: #E5E5EA;
+  --blue: #007AFF;
+  --orange: #FF9500;
+  --green: #34C759;
+  --red: #FF3B30;
+  --yellow: #FFCC00;
+  --t1: #1C1C1E;
+  --t2: #636366;
+  --t3: #AEAEB2;
+  --t4: #C7C7CC;
+  --f: 'Noto Sans JP', -apple-system, 'SF Pro Text', 'Hiragino Sans', sans-serif;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(--t1); font-family: var(--f); -webkit-font-smoothing: antialiased; }
+::-webkit-scrollbar { display: none; }
+@keyframes fi { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.fi { animation: fi .25s ease both; }
